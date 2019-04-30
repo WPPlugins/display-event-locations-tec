@@ -4,7 +4,7 @@ Donate Link: https://paypal.me/michaelw13?locale.x=en_US
 Tags: events, customization, modern-tribe, override, template
 Requires at least: 4.6
 Tested up to: 5.1.1
-Stable tag: 1.0
+Stable tag: 1.0.1
 Requires PHP: 5.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -28,7 +28,7 @@ This section describes how to install the plugin and get it working.
 
 = I have activated the plugin, but the tooltip still looks the same. Why does the tooltip not list the event's location? =
 
-Make sure that the plugin 'Add Event Venue to Full Calendar' is enabled in the backend. Once it is enabled and active, deactivate the plugin for 'The Events Calendar' or 'The Events Calendar Pro' and then re-enable it. When you hover over an event on the month view, the tooltip should now display the event's location name.
+Make sure that the plugin 'Display Event Locations for The Events Calendar' is enabled in the backend. Once it is enabled and active, deactivate the plugin for 'The Events Calendar' or 'The Events Calendar Pro' and then re-activate it. When you hover over an event on the month view, the tooltip should now display the event's location name.
 
 = Does this plugin display anything other than the name of the event's location? =
 
@@ -53,11 +53,21 @@ Yes. This plugin will modify the tooltip for events created with the classic/sta
 
 == Changelog ==
 
+= 1.0.1 =
+* FIXED - Adjusted readme.txt to display screenshots
+* CHANGED - Changed CSS Class from 'tribe-events-location' to 'deltec-tribe-events-location'
+* MISC. - Added Plugin Logo Assets
+
 = 1.0 =
-* Released on April 28, 2019
+* Released on April 29, 2019
 * Initial release
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Fixed typos in readme.txt
+Added Logos
+Changed CSS Class from 'tribe-events-location' to 'deltec-tribe-events-location'
 
 = 1.0 =
 Initial release!
@@ -70,4 +80,4 @@ Initial release!
 1. https://support.theeventscalendar.com/153124-Themers-Guide
 
 === CSS Classes: ===
-* tribe-events-location - Within the tooltip/popup the text 'Location: Event-Location-Here' is wrapped in this class. Use this to style the information within the popup. 
+* deltec-tribe-events-location - Within the tooltip/popup the text 'Location: Event-Location-Here' is wrapped in this class. Use this to style the information within the popup.
