@@ -4,7 +4,7 @@ Donate Link: https://paypal.me/michaelw13?locale.x=en_US
 Tags: events, customization, modern-tribe, override, template
 Requires at least: 4.6
 Tested up to: 5.1.1
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 Requires PHP: 5.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -53,6 +53,11 @@ Yes. This plugin will modify the tooltip for events created with the classic/sta
 
 == Changelog ==
 
+= 1.0.2 =
+* Released on May 10, 2019
+* ADDED - require_once to plugin.php to call tribe_events_template() after the plugin has been activated
+* FIXED - Modern Tribe plugin no longer needs to be deactivated and reactivated for this plugin's changes to take effect
+
 = 1.0.1 =
 * FIXED - Adjusted readme.txt to display screenshots
 * CHANGED - Changed CSS Class from 'tribe-events-location' to 'deltec-tribe-events-location'
@@ -63,6 +68,11 @@ Yes. This plugin will modify the tooltip for events created with the classic/sta
 * Initial release
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+Released on May 10, 2019
+ADDED - require_once to plugin.php to call tribe_events_template() after the plugin has been activated
+FIXED - Modern Tribe plugin no longer needs to be deactivated and reactivated for this plugin's changes to take effect
 
 = 1.0.1 =
 Fixed typos in readme.txt
