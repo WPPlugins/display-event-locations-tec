@@ -4,7 +4,7 @@ Donate Link: https://paypal.me/michaelw13?locale.x=en_US
 Tags: events, customization, modern-tribe, override, template
 Requires at least: 4.6
 Tested up to: 5.1.1
-Stable tag: 1.0.2
+Stable tag: 1.1
 Requires PHP: 5.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -28,7 +28,15 @@ This section describes how to install the plugin and get it working.
 
 = I have activated the plugin, but the tooltip still looks the same. Why does the tooltip not list the event's location? =
 
-Make sure that the plugin 'Display Event Locations for The Events Calendar' is enabled in the backend. Once it is enabled and active, deactivate the plugin for 'The Events Calendar' or 'The Events Calendar Pro' and then re-activate it. When you hover over an event on the month view, the tooltip should now display the event's location name.
+The changes can take about a minute to be reflected.
+
+First, make sure that the plugin 'Display Event Locations for The Events Calendar' is enabled in the backend.
+
+If you click on an event within the calendar and then click the "< All Events" link to go back to the calendar, the changes should then be reflected.
+
+If you still aren't seeing the location displayed within the tooltip, you can also try viewing your calendar in a different browser or try clearing your browser's cache and then viewing your calendar again.
+
+If you still cannot figure out why the location is not displaying, feel free to submit a support ticket and we will be more than happy to help you!
 
 = Does this plugin display anything other than the name of the event's location? =
 
@@ -53,10 +61,11 @@ Yes. This plugin will modify the tooltip for events created with the classic/sta
 
 == Changelog ==
 
-= 1.0.2 =
-* Released on May 10, 2019
-* ADDED - require_once to plugin.php to call tribe_events_template() after the plugin has been activated
-* FIXED - Modern Tribe plugin no longer needs to be deactivated and reactivated for this plugin's changes to take effect
+= 1.1 =
+* Released on May 12, 2019
+* FIXED - Deactivation/Reactivation Bug
+* IMPLEMENTED - tribe_events_template_data_array() Hook
+* MISC. - All single-event.php Override Files Removed
 
 = 1.0.1 =
 * FIXED - Adjusted readme.txt to display screenshots
@@ -69,10 +78,8 @@ Yes. This plugin will modify the tooltip for events created with the classic/sta
 
 == Upgrade Notice ==
 
-= 1.0.2 =
-Released on May 10, 2019
-ADDED - require_once to plugin.php to call tribe_events_template() after the plugin has been activated
-FIXED - Modern Tribe plugin no longer needs to be deactivated and reactivated for this plugin's changes to take effect
+= 1.1 =
+Version 1.1 addresses and fixes the need to deactivate and then reactivate the Modern Tribe Events System plugin. Feel free to activate our plugin and go about your business.
 
 = 1.0.1 =
 Fixed typos in readme.txt

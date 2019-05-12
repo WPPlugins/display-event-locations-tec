@@ -5,7 +5,7 @@
  * Description: Add the event venue/location to the tooltip that is displayed on hover over in the month view of the claendar when using The Events Calenar or The Events Calendar Pro by Modern Tribe.
  * Author: Michael Weiner
  * Author URI: https://thetechsurge.com/
- * Version: 1.0.2
+ * Version: 1.1
  * License: GPL2+
  * License URI: http://www.gnu.org/licenses/gpl-2.0.txt
  */
@@ -52,7 +52,15 @@ function deltec_tribe_filter_template_paths ( $file, $template ) {
 
 add_filter( 'tribe_events_template', 'deltec_tribe_filter_template_paths', 10, 2 ); // Call the function created to check for additional overrides
 
-// Call the main Modern Tribe initalizer file to have it call 'tribe_events_template()' a second time
-if (file_exists(ABSPATH . plugins_url() . '/the-events-calendar/the-events-calendar.php')) { // Check to see if file exists before requiring it
-	require_once( ABSPATH . plugins_url() . '/the-events-calendar/the-events-calendar.php'); // Require 'the-events-calendar.php'
+
+
+function deltec_tribe_template_data_array ( $json, $event, $additional ){
+	$venue = tribe_get_venue_id( $event );
+	if ( $venue ){
+		$json['venue'] = $venue;
+		$json['venue_link'] = tribe_get_venue_link( $venue, false );
+		$json['venue_title'] = tribe_get_venue( $venue );
+	}
+	return $json;
 }
+add_filter( 'tribe_events_template_data_array', 'deltec_tribe_template_data_array', 10, 3 ); // Add hook to add additional information to the array of data used for the template
