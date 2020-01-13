@@ -4,7 +4,7 @@ Donate Link: https://paypal.me/michaelw13
 Tags: events, customization, modern-tribe, override, template
 Requires at least: 4.6
 Tested up to: 5.3.2
-Stable tag: 2.1
+Stable tag: 2.2
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -13,7 +13,7 @@ This plugin works with The Events Calendar by Modern Tribe. It changes the popup
 
 == Description ==
 
-This plugin overrides the standard template for the tooltip that is displayed when a user hovers over an event on the month display of The Events Calendar. The name of the event's venue/location that is entered with the event will be displayed under the date and time that the event occurs. The full street address for the location can also be enabled to be displayed directly underneath the name of the venue of the event. The location name and address are pulled in from the events system itself for each individual event. All of the other elements of the template remain unchanged.
+This plugin overrides the standard template for the tooltip that is displayed when a user hovers over an event on the month display of The Events Calendar. The name of the event's venue/location that is entered with the event will be displayed under the date and time that the event occurs. The full street address for the location can also be enabled to be displayed directly underneath the name of the venue of the event. The location name and address are pulled in from the events system itself for each individual event. All of the other elements of the tooltip remain unchanged.
 
 == Installation ==
 
@@ -21,21 +21,19 @@ This section describes how to install the plugin and get it working.
 
 **From the WordPress Plugin Directory**
 
-The official Display Event Location for The Events Calendar WordPress Plugin can be found [here](https://wordpress.org/plugins/display-event-locations-tec/).
+The official Display Event Location for The Events Calendar WordPress Plugin can be found at: [https://wordpress.org/plugins/display-event-locations-tec/](https://wordpress.org/plugins/display-event-locations-tec/).
 
 The plugin can be downloaded and installed right from your Wordpress administration area by going to `Plugins > Add New` and searching for "Display Event Location for The Events Calendar by Weiner" and clicking "Install" and then by clicing the blue "Activate" after the installation has completed.
-
-The `.zip` of the Display Event Location for The Events Calendar Wordpress Plugin can be downloarded right from Wordpress.org using the link above.
 
 **From the Github Repository**
 
 Go to the [releases](https://github.com/mike-weiner/display-event-locations-tec/releases) section of the repository and download the display-event-locations-tec.zip from the most recent release.
 
-Once you have downloaded the display-event-locations-tec.zip from the releases section of this repo, from your WordPress administration panel, go to `Plugins > Add New` and click the gray `Upload Plugin` button at the top of the page. Select the display-event-locations-tec.zip file to upload from your machine when prompted.
+Once you have downloaded the `display-event-locations-tec.zip` from the releases section of this repo sign into the backend of your Wordpress website. From your WordPress administration panel, go to `Plugins > Add New` and click the gray `Upload Plugin` button at the top of the page. Select the `display-event-locations-tec.zip` file to upload from your machine when prompted.
 
 Wordpress will install the plugin. Once the installation is complete, you will be able to activate the plugin and begin using it!
 
-Enjoy! If you have any questions or issues please open a [new issue on the Github repository](https://github.com/mike-weiner/display-event-locations-tec/issues) or submit a support ticket on the Wordpress Plugin directory listing for the Display Event Location for The Events Calendar plugin found [here](https://wordpress.org/support/plugin/display-event-locations-tec/).
+Enjoy! If you have any questions or issues please open a [new issue on the Github repository](https://github.com/mike-weiner/display-event-locations-tec/issues) or [submit a support ticket](https://wordpress.org/support/plugin/display-event-locations-tec/) on the Wordpress Plugin directory listing for the Display Event Location for The Events Calendar plugin.
 
 == Frequently Asked Questions ==
 
@@ -47,9 +45,11 @@ If you click on an event within the calendar and then click the `< All Events` l
 
 If you still aren't seeing the location displayed within the tooltip, you can also try viewing your calendar in a different browser or try clearing your browser's cache and then viewing your calendar again.
 
+If the changes to the tooltip are still not present, try updating an existing event or creating a new test event. Save and publish the event. Then, take a peak at your calendar. The changes to the tooltip should now be reflected!
+
 If you still cannot figure out why the location is not displaying, feel free to submit a support ticket and we will be more than happy to help you!
 
-> TLDR; Sometimes data is cached in your browser. If your tooltip does not change after a page refresh, try clearing your browser's cache. You can also try viewing the calendar on a different device to determine if it is indeed a caching issue. If that does not work, please submit a support ticket.
+> TLDR; Sometimes a small change is difficult. Give it a few minutes, and if you get frustrated we are here to help you! [Submit a support ticket](https://wordpress.org/support/plugin/display-event-locations-tec/) on Wordpress.org or [open a new issue](https://github.com/mike-weiner/display-event-locations-tec/issues) on the Github repository and we'll help get you up and running! :)
 
 = Does this plugin display anything other than the name of the event's location? =
 
@@ -57,11 +57,21 @@ Yes. You can choose to display just the name of the location or the name of the 
 
 See the FAQ titled "How do I display the street address underneath the location name within the looptip?" (below) to learn how to enanle the street address within the tooltip.
 
+= How do I change the phrase "Location: " that is diplayed before the name of an event's venue/location within the tooltip? =
+
+Hover over "Settings" in the left-hand sidebar within the administration area of your Wordpress installation. Click on "Display Event Locations for The Events Calendar" from the flyout that appears. 
+
+Once the page loads, click the edit the text within the `Tooltip Message Before Venue/Location Name` textbox.
+
+Once the you have edited the message to what you would like, click the blue "Save Changes" button. 
+
+Once the page reloads, scroll to the bottom of the page and under the "Preview Tooltip" area, the fake tooltip should display your custom message before the event's venue/location name.
+
 = How do I display the street address underneath the location name within the looptip? =
 
 Hover over "Settings" in the left-hand sidebar within the administration area of your Wordpress installation. Click on "Display Event Locations for The Events Calendar" from the flyout that appears. 
 
-Once the page loads, click the checkbox for the "Show Full Venue Address Inside Tooltip" option. Once the checkbox is selected, click the blue "Save Changes" button. 
+Once the page loads, click the checkbox for the `Show Full Venue Address Inside Tooltip` option. Once the checkbox is selected, click the blue "Save Changes" button. 
 
 Once the page reloads, scroll to the bottom of the page and under the "Preview Tooltip" area, the fake tooltip should display the location and fake street address underneath.
 
@@ -81,7 +91,11 @@ Yes, this plugin will change the tooltip for both regular and featured events.
 
 = Does this plugin work for events created with the block editor? =
 
-No. This plugin will NOT modify the tooltip for events created with the the block editor for either the standard or pro versions of _The Events Calendar_.
+Yes! This plugin will modify the tooltip for events created with the the block editor for either the standard or pro versions of _The Events Calendar_.
+
+= I am having issues with the tooltip not showing the venue name and/or address with events created with the block editor. Why? =
+
+As great as the block editor is, it can cause issues sometimes. For events that you create with the block editor, make sure a venue or location is set for each event! Make sure to double check any events that the tooltip is not working on! Sometime they are removed from the event. If any issues persit, [let us know](https://wordpress.org/support/plugin/display-event-locations-tec/) and we will take a look under the hood!
 
 == Screenshots==
 
@@ -92,6 +106,26 @@ No. This plugin will NOT modify the tooltip for events created with the the bloc
 5. This is what the tooltip for a featured event will look like after activating this plugin with the location name and street address enabled.
 
 == Changelog ==
+
+= 2.2 = 
+* Released on January 13, 2020
+* Added: All code has been cleaned and documented! Rejoice!
+* Added: All function and variable names now use the global plugin prefix: $deltec_
+* Added: Tooltip overrides for events created with the block editor has been re-enabled. 
+* Added: deltec_get_tec_plugin_version() has been added to get the version of the current version of The Events Calendar or The Events Calendar Pro that is installed and activated in preparation for The Events Calendar version 5.0!
+* Notice: Modern Tribe has announced that verion 5.0 will be released sometime this month (it is nearing the end of its beta!). We are working to get support for version 5.0 ready for launch. Please be aware that if you update to version 5.0 your tooltip will not be the same as the new version brings an entirely new look! We will work to get support for version 5.0 out ASAP! Keep your eye out for an update. 
+* Edited: /includes/settings-page/admin-page.php
+* Edited: /includes/settings-page/settings-page.php
+* Edited: /includes/settings-page/settings-register.php
+* Edited: /includes/settings-page/settings-callbacks.php
+* Edited: /includes/settings-page/settings-validate.php
+* Edited: /tribe-events/month/tooltip.php
+* Edited: plugin.php
+* Edited: README.md
+* Removed: /tribe/events/month/tooltip.php
+* Removed: /tribe/events/month/pro/tooltip.php
+* Removed: /tribe-events/month/pro/tooltip.php
+
 
 = 2.1 =
 * Released on January 8, 2020
@@ -159,6 +193,9 @@ No. This plugin will NOT modify the tooltip for events created with the the bloc
 
 == Upgrade Notice ==
 
+= 2.2 =
+A second update in a week? Yessir! Code has been cleaned and documented. Support for tooltip customizations for events created with the block editor has been restored. Excess files have been removed. (Post holiday workout anyone?) And we are preparing for The Events Claendar version 5.0! A busy couple of weeks ahead!
+
 = 2.1 = 
 Happy New Year!! Version 2.1 is a small, powerful update to welcome the new decade. You can now opt to display an event's location underneath the location name within the tooltip! Support for WordPress 5.2.3 has also been added. 
 
@@ -188,6 +225,9 @@ Initial release!
 === References: ===
 Below are resources and references that were used to help develop parts of this plugin. 
 
-1. [https://theeventscalendar.com/support/forums/topic/altering-event-tooltip-display-displaying-additional-fields-in-tooltips/](https://theeventscalendar.com/support/forums/topic/altering-event-tooltip-display-displaying-additional-fields-in-tooltips/)
-2. [https://theeventscalendar.com/support/forums/topic/override-templates-via-custom-plugin/](https://theeventscalendar.com/support/forums/topic/override-templates-via-custom-plugin/)
-3. [https://support.theeventscalendar.com/153124-Themers-Guide](https://support.theeventscalendar.com/153124-Themers-Guide)
+1. [https://docs.theeventscalendar.com/reference/hooks/tribe_events_template_data_array/](https://docs.theeventscalendar.com/reference/hooks/tribe_events_template_data_array/)
+2. [https://theeventscalendar.com/support/forums/topic/altering-event-tooltip-display-displaying-additional-fields-in-tooltips/](https://theeventscalendar.com/support/forums/topic/altering-event-tooltip-display-displaying-additional-fields-in-tooltips/)
+3. [https://theeventscalendar.com/support/forums/topic/override-templates-via-custom-plugin/](https://theeventscalendar.com/support/forums/topic/override-templates-via-custom-plugin/)
+4. [https://support.theeventscalendar.com/153124-Themers-Guide](https://support.theeventscalendar.com/153124-Themers-Guide)
+5. [https://gist.github.com/cliffordp/b76421f2490a8b8995493f203e11b331](https://gist.github.com/cliffordp/b76421f2490a8b8995493f203e11b331)
+6. [https://gist.github.com/cliffordp/9b8d60d7983af87c3656166766e7cdf0](https://gist.github.com/cliffordp/9b8d60d7983af87c3656166766e7cdf0)
