@@ -4,16 +4,18 @@ Donate Link: https://paypal.me/michaelw13
 Tags: events, customization, modern-tribe, override, template
 Requires at least: 4.6
 Tested up to: 5.3.2
-Stable tag: 3.0.1
+Stable tag: 3.0.2
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-This plugin works with The Events Calendar by Modern Tribe. It changes the popup on the month view to include the event's location within the popup.
+This plugin can add the name and street address of an event's venue to the tooltip of the full calendar within The Events Calendar event system.
 
 == Description ==
 
-This plugin overrides the template for the tooltip that is displayed when a user hovers over an event on the month display of The Events Calendar. The name of the event's venue/location that is entered with the event will be displayed under the date and time that the event occurs. The full street address for the location can also be enabled to be displayed directly underneath the name of the venue of the event. The venue/location name and address are pulled in from the events system itself for each individual event. All of the other elements of the tooltip remain unchanged.
+This plugin overrides the template for the tooltip that is displayed when a user hovers over an event on the month display of The Events Calendar and The Events Calendar Pro. The name of the event's venue/location that is entered with the event will be displayed under the date and time that the event occurs. The full street address for the location can also be enabled to be displayed directly underneath the name of the venue of the event. The venue/location name and address are pulled in from the events system itself for each individual event. All of the other elements of the tooltip remain unchanged.
+
+[The Events Calendar](https://theeventscalendar.com/product/wordpress-events-calendar/) and [The Events Calendar Pro](https://theeventscalendar.com/product/wordpress-events-calendar-pro/) are Wordpress plugins developed by [Modern Tribe](https://tri.be). 
 
 == Installation ==
 
@@ -39,7 +41,7 @@ If you have any questions or issues please open a [new issue on the Github repos
 
 = I have activated the plugin, but the tooltip still looks the same. Why does the tooltip not list the event's location and/or address? =
 
-First, make sure that the plugin 'Display Event Locations for The Events Calendar' is installed and activated. To check this, click on the `Plugins` option from the left-hand administration sidebar in Wordpress. Once the page loads, make sure "Display Event Locations for The Events Calendar" is activated. 
+First, make sure that the plugin 'Display Event Location for The Events Calendar' is installed and activated. To check this, click on the `Plugins` option from the left-hand administration sidebar in Wordpress. Once the page loads, make sure "Display Event Location for The Events Calendar" is activated. 
 
 If the plugin is active and the changes to the tooltip are still not present, try updating an existing event or creating a new test event. Save and publish the event. Then, take a peak at your calendar on the front-end of your website. The changes to the tooltip should now be reflected!
 
@@ -57,7 +59,7 @@ See the FAQ titled "How do I display the street address underneath the location 
 
 = How do I change the phrase "Location: " that is diplayed before the name of an event's venue/location within the tooltip? =
 
-Hover over `Settings` in the left-hand sidebar within the administration area of your Wordpress website. Click on `Display Event Locations for The Events Calendar` from the flyout that appears. 
+Hover over `Settings` in the left-hand sidebar within the administration area of your Wordpress website. Click on `Display Event Location for The Events Calendar` from the flyout that appears. 
 
 Once the page loads, click the edit the text within the `Tooltip Message Before Venue/Location Name` textbox.
 
@@ -67,7 +69,7 @@ Once the page reloads, scroll to the bottom of the page and under the "Preview T
 
 = How do I display the street address underneath the location name within the looptip? =
 
-Hover over `Settings` in the left-hand sidebar within the administration area of your Wordpress installation. Click on `Display Event Locations for The Events Calendar` from the flyout that appears. 
+Hover over `Settings` in the left-hand sidebar within the administration area of your Wordpress installation. Click on `Display Event Location for The Events Calendar` from the flyout that appears. 
 
 Once the page loads, click the checkbox for the `Show Full Venue Address Inside Tooltip` option. Once the checkbox is selected, click the blue `Save Changes` button. 
 
@@ -102,7 +104,7 @@ As great as the block editor is it can cause issues, sometimes. For events that 
 
 == Screenshots==
 
-1. The settings page for the Display Event Locations for The Events Calendar plugin. This is where you can change what is displayed on your tooltip when a user hovers over an event on your website's calendar. Notice the preview for what the tooltip will display at the bottom of this page. 
+1. The settings page for the Display Event Location for The Events Calendar plugin. This is where you can change what is displayed on your tooltip when a user hovers over an event on your website's calendar. Notice the preview for what the tooltip will display at the bottom of this page. 
 2. This is what the tooltip for a regular event will look like after activating this plugin with only the location name enabled with the v2 calendar template.
 3. This is what the tooltip for a regular event will look like after activating this plugin with the location name and street address enabled with the v2 calendar template.
 4. This is what the tooltip for a featured event will look like after activating this plugin with only the location name enabled with the v2 calendar template.
@@ -114,12 +116,21 @@ As great as the block editor is it can cause issues, sometimes. For events that 
 
 == Changelog ==
 
+= 3.0.2 = 
+* Released on February 8, 2020
+* Fixed: Fixed inconsistencies in the plugin name within the files headers.
+* Fixed: Removed unintended logic from plugin.php that used tribe_events_views_v2_is_enabled().
+* Updated: The description of this plugin has been updated to reflect new features.
+* Edited: plugin.php
+* Edited: README.md* Edited: /includes/settings-page/admin-page.php
+* Edited: /includes/settings-page/settings-page.php
+* Edited: /includes/settings-page/settings-callbacks.php
+
 = 3.0.1 = 
 * Released on February 7, 2020
 * Fixed: Fixed the file path for the currently active theme within deltec_tribe_custom_template_paths_v2_views(). This will allow TEC to look into your active theme directory (correctly) to grab any additional template overrides after it has pulled the templates from our plugin in. 
 * Edited: plugin.php
 * Edited: README.md
-
 
 = 3.0 = 
 * Released on February 7, 2020
@@ -169,7 +180,6 @@ As great as the block editor is it can cause issues, sometimes. For events that 
 * Removed: /tribe/events/month/tooltip.php
 * Removed: /tribe/events/month/pro/tooltip.php
 * Removed: /tribe-events/month/pro/tooltip.php
-
 
 = 2.1 =
 * Released on January 8, 2020
@@ -236,6 +246,9 @@ As great as the block editor is it can cause issues, sometimes. For events that 
 * Initial release
 
 == Upgrade Notice ==
+
+= 3.0.2 =
+More quick updates are on the horizon! Code has been cleaned and further simplified, and plugin names have been made consistent. Please let us know if you experience any issues!
 
 = 3.0.1 = 
 A quick bug fix has been deployed to make sure TEC looks into the correct directory within your active theme to be able to pull in any additional template overrides. Have a great weekend!
