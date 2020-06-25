@@ -3,8 +3,8 @@ Contributors: vikings412
 Donate Link: https://paypal.me/michaelw13
 Tags: events, customization, modern-tribe, override, template
 Requires at least: 4.6
-Tested up to: 5.4.1
-Stable tag: 3.2
+Tested up to: 5.4.2
+Stable tag: 3.3
 Requires PHP: 5.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -29,9 +29,9 @@ The plugin can be downloaded and installed right from your WordPress administrat
 
 ### From the Github Repository
 
-Go to the [releases](https://github.com/mike-weiner/display-event-locations-tec/releases) section of the repository and download the `wordpress-display-event-locations-tec.zip` from the most recent release.
+Go to the [releases](https://github.com/mike-weiner/display-event-locations-tec/releases) section of the repository and download the `wordpress-[version]-display-event-locations-tec.zip` from the most recent release.
 
-Once you have downloaded the `wordpress-display-event-locations-tec.zip` from the releases section of this repo sign into the backend of your WordPress website. From your WordPress administration panel, go to `Plugins > Add New` and click the gray `Upload Plugin` button at the top of the page. Select the `wordpress-display-event-locations-tec.zip` file to upload from your machine when prompted.
+Once you have downloaded the `wordpress-[version]-display-event-locations-tec.zip` from the releases section of this repo sign into the backend of your WordPress website. From your WordPress administration panel, go to `Plugins > Add New` and click the gray `Upload Plugin` button at the top of the page. Select the `wordpress-[version]-display-event-locations-tec.zip` file to upload from your machine when prompted.
 
 WordPress will install the plugin. Once the installation is complete, you will be able to activate the plugin and begin using it! Enjoy! 
 
@@ -49,7 +49,7 @@ If you still aren't seeing the location displayed within the tooltip, you can al
 
 If you still cannot figure out why the location is not displaying, feel free to submit a support ticket and we will be more than happy to help you!
 
-> TLDR; Sometimes a small change is difficult. Give it a few minutes, and if you get frustrated we are here to help you! [Submit a support ticket](https://wordpress.org/support/plugin/display-event-locations-tec/) on Wordpress.org or [open a new issue](https://github.com/mike-weiner/display-event-locations-tec/issues) on the Github repository and we'll help get you up and running! :)
+> TLDR; Sometimes a small change is difficult. Give it a few minutes, and if you get frustrated we are here to help you! [Submit a support ticket](https://wordpress.org/support/plugin/display-event-locations-tec/) on WordPress.org or [open a new issue](https://github.com/mike-weiner/display-event-locations-tec/issues) on the Github repository and we'll help get you up and running! :)
 
 = Does this plugin display anything other than the name of the event's location? =
 
@@ -77,7 +77,7 @@ Once the you have removed all of the text in the box, click the blue `Save Chang
 
 Once the page reloads, scroll to the bottom of the page and under the "Preview Tooltip" area, the fake tooltip should display no custom message before the event's venue/location name.
 
-= How do I display the street address underneath the location name within the looptip? =
+= How do I display the street address underneath the location name within the tooltip? =
 
 Hover over `Settings` in the left-hand sidebar within the administration area of your WordPress installation. Click on `Display Event Location for The Events Calendar` from the flyout that appears. 
 
@@ -136,6 +136,30 @@ As great as the block editor is it can cause issues, sometimes. For events that 
 9. This is what the tooltip for a featured event will look like after activating this plugin with the location name and street address enabled with the legacy calendar template.
 
 == Changelog ==
+
+= 3.3 =
+* Released on June 24, 2020
+* Added: Tested up to tag changed to 5.4.2 as support with WordPress 5.4.2 has been confirmed
+* Added: Stable tag changed to 3.3 to reflect latest version
+* Added: Support with The Events Calendar 5.1.4 has been confirmed
+* Added: Support with The Events Calendar PRO 5.1.3 has been confirmed
+* Fixed: Removed excess HTML from `tooltip.php` in `/tribe-events/month/`
+* Fixed: New Author URI that will link out to my new personal website
+* Fixed: Clarified the description of `.deltec-tooltip-message` in the CSS classes area of the arbitrary section of the README
+* Fixed: Fixed the typo in admin warning that is displayed with The Events Calendar is not activated on the site
+* Fixed: Fixed typos in `plugin.php` file
+* Fixed: Fixed the typo in special thanks section of the README
+* Fixed: Fixed typos in previous upgrade notices within the README
+* Fixed: Fixed typos in the comments of `settings-callbacks.php` in `includes/settings-page/`
+* Fixed: Fixed typos in the comments of `settings-page.php` in `includes/settings-page/`
+* Fixed: Fixed typos in the comments of `settings-validate.php` in `includes/settings-page/`
+* Edited: `plugin.php`
+* Edited: `README.md`
+* Edited: `includes/settings-page/settings-callbacks.php`
+* Edited: `includes/settings-page/settings-page.php`
+* Edited: `includes/settings-page/settings-validate.php`
+* Edited: `/tribe/events/month/calendar-body/day/calendar-events/calendar-event/tooltip/title.php`
+* Edited: `/tribe-events/month/tooltip.php`
 
 = 3.2 =
 * Released on May 13, 2020
@@ -240,7 +264,7 @@ As great as the block editor is it can cause issues, sometimes. For events that 
 = 2.1 =
 * Released on January 8, 2020
 * Added: The event street address can now be displayed within the tooltip underneath the location name.
-* Added: Uninstallation Hook (Your settings for this plugin will now be deleted from the wp_ database when you uninstall this plugin.)
+* Added: Uninstall Hook (Your settings for this plugin will now be deleted from the wp_ database when you uninstall this plugin.)
 * Added: An additional line break has been added to featured event tooltips to make things more readable!
 * Added: Travis CI has been implemented to automatically check for any syntax and compatibility issues with modern and common versions of PHP. 
 * Added: New screenshots of the plugin to show the new feature of being able to add the street address to the tooltip.
@@ -303,6 +327,9 @@ As great as the block editor is it can cause issues, sometimes. For events that 
 
 == Upgrade Notice ==
 
+= 3.3 = 
+Today's update continues quality of life improvements to help better your experience while also working to keep our footprint on your installation to a minimum. Unnecessary code has been removed. Typos continue to be fixed. Comments have been simplified. Documentation has been reworded for clarity. Updated developer contact information and URIs have been put into place. -- As always, if you experience any issues open a support ticket and I'll get you up and running. Have a great, productive day!
+
 = 3.2 =
 Today's update brings a revamp of the CSS class structure for all information that this plugin adds to the tooltip in your monthly view! You can now control the stylization of all of the individual components that can be added to the tooltip to display your event's location and its street address (if enabled). You can find more detailed information about the new CSS class structure in the Arbitrary section on CSS Classes of the Github Repository[README](https://github.com/mike-weiner/display-event-locations-tec#css-classes). Support for WordPress 5.4.1 has also been confirmed in testing. As always, please let us know if you experience any issues!
 
@@ -322,7 +349,7 @@ A quick bug fix has been deployed to make sure TEC looks into the correct direct
 Support for the beautiful v2 calendar views introduced with The Events Calendar 5.0 is here! This update not only adds support for the new tooltip within the v2 calendar views, but it also fixes a handful of bugs, adds greater code documentation, and addresses several quality-of-life issues with the plugin. As usual, please let us know if you run into any issues! where there's a will there's a way, the deltec dev team.
 
 = 2.2 =
-A second update in a week? Yessir! Code has been cleaned and documented. Support for tooltip customizations for events created with the block editor has been restored. Excess files have been removed. (Post holiday workout anyone?) And we are preparing for The Events Claendar version 5.0! A busy couple of weeks ahead!
+A second update in a week? Yessir! Code has been cleaned and documented. Support for tooltip customizations for events created with the block editor has been restored. Excess files have been removed. (Post holiday workout anyone?) And we are preparing for The Events Calendar version 5.0! A busy couple of weeks ahead!
 
 = 2.1 = 
 Happy New Year!! Version 2.1 is a small, powerful update to welcome the new decade. You can now opt to display an event's location underneath the location name within the tooltip! Support for WordPress 5.2.3 has also been added. 
@@ -345,10 +372,10 @@ Initial release!
 == Arbitrary section ==
 
 === CSS Classes: ===
-* `.deltec-tooltip-message` - A `div` or `paragraph` element that surrounds all of the information that is added to the tooltip by this plugin. **Note:** For the new calendar views in The Events Calendar v5.0+ this class is defined by a paragraph element. For the older calendar views, this class is represented by a div element.
+* `.deltec-tooltip-message` - A `div` or `paragraph` element that surrounds all of the information that is added to the tooltip by this plugin. **Note:** For the new v2 calendar views available in The Events Calendar v5.0+ this class is defined by a paragraph element. For the legacy calendar views, this class is represented by a div element.
 * `.deltec-location-name-prefix` - A `span` element that surrounds the prefix message that you can set in the Display Event Location for The Events Calendar settings area in the textfield labeled ***Tooltip Message Before Venue/Location Name***
 * `.deltec-location-name` - A `span` element that surrounds the name of the event's venue/location name.
-* `.deltec-street-address` - A `span` element that surrounds the all elements of the street addressed for the event's venue/location (if enabled in Display Event Location for The Events Calendar settings area)
+* `.deltec-street-address` - A `span` element that surrounds the all elements of the street address for the event's venue/location (if enabled in Display Event Location for The Events Calendar settings area)
 
 === Github Repository === 
 * The Github Repository can be found [here](https://github.com/mike-weiner/display-event-locations-tec). 
@@ -365,4 +392,4 @@ Below are resources and references that were used to help develop parts of this 
 7. [https://gist.github.com/cliffordp/b76421f2490a8b8995493f203e11b331](https://gist.github.com/cliffordp/b76421f2490a8b8995493f203e11b331)
 
 === Special Thanks: ===
-A special thank you to user [@cliffordp](https://github.com/cliffordp) on Github for several helpful gists that were used as boilerplates achieve certain functionality within this plugin.
+A special thank you to user [@cliffordp](https://github.com/cliffordp) on Github for several helpful gists that were used as boilerplates to achieve certain functionality within this plugin.
